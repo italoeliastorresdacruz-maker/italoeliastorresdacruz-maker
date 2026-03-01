@@ -36,7 +36,7 @@ See more by accessing my repositories.
  <a href="https://www.linkedin.com/in/%C3%ADtalo-elias-torres-da-cruz/">
  <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" />
  </a>
- <a href="italoeliastorresdacruz@gmail.com">
+ <a href="mailto:italoeliastorresdacruz@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"
  </a>
 
